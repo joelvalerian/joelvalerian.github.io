@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="max-w-xl mx-auto p-6">
+
+  <header class="flex justify-between border-b pb-4">
+    <a href="index.html" class="font-bold">Home</a>
+    <nav class="flex gap-4">
+      <a href="about.html" class="hover:underline">About</a>
+      <a href="blog.html" class="hover:underline">Blog</a>
+      <a href="contact.html" class="hover:underline">Contact</a>
+    </nav>
+  </header>
+
+  <main class="py-8">
+    <h1 class="text-2xl font-bold">Contact</h1>
+    <ul class="mt-4 space-y-2">
+      <li>Email: <button id="email" class="underline cursor-pointer">show address</button></li>
+      <li>GitHub: <a href="https://github.com/joelvalerian" class="underline">joelvalerian</a></li>
+      <li>LinkedIn: <a href="https://linkedin.com/in/joelvalerian" class="underline">joelvalerian</a></li>
+    </ul>
+  </main>
+
+  <footer class="border-t pt-4 text-sm text-gray-500">
+    &copy; 2027 Joel Valerian
+  </footer>
+
+  <script>
+    const button = document.getElementById("email");
+    button.addEventListener("click", () => {
+      const user = "joelvalerian";            // the part before @
+      const domain = "gmail.com";  // the part after @
+      const link = document.createElement("a");
+      link.href = `mailto:${user}@${domain}`;
+      link.textContent = `${user}@${domain}`;
+      link.className = "underline";
+      button.replaceWith(link);
+    });
+  </script>
+
+</body>
+</html>
