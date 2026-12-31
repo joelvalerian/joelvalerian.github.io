@@ -21,8 +21,9 @@
     <h1 class="text-2xl font-bold">Contact</h1>
     <ul class="mt-4 space-y-2">
       <li>Email: <button id="email" class="underline cursor-pointer">show address</button></li>
-      <li>GitHub: <a href="https://github.com/joelvalerian" class="underline">joelvalerian</a></li>
-      <li>LinkedIn: <a href="https://linkedin.com/in/joelvalerian" class="underline">joelvalerian</a></li>
+      <li><a href="https://github.com/joelvalerian" class="underline">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/joelvalerian" class="underline">LinkedIn</a></li>
+      <li><a href="https://scholar.google.com/citations?user=2elcmGsAAAAJ" class="underline">Scholar</a></li>
     </ul>
   </main>
 
@@ -33,8 +34,8 @@
   <script>
     const button = document.getElementById("email");
     button.addEventListener("click", () => {
-      const user = "joelvalerian";            // the part before @
-      const domain = "gmail.com";  // the part after @
+      const user = "joel.valerian";            // the part before @
+      const domain = "student.unimelb.edu.au";  // the part after @
       const link = document.createElement("a");
       link.href = `mailto:${user}@${domain}`;
       link.textContent = `${user}@${domain}`;

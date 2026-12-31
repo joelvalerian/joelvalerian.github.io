@@ -5,15 +5,14 @@ Static files for my personal website, hosted on GitHub Pages. The original draft
 ## Structure
 
 ```
-.
+/
 ├── index.html
 ├── about.html
 ├── blog.html
 ├── contact.html
 ├── 404.html
 ├── blog/
-│   ├── 2026-12-31_1.html
-│   └── 2026-12-31_2.html
+│   └── YYYY-MM-DD_N.html
 └── README.md
 ```
 
